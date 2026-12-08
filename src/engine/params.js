@@ -10,5 +10,5 @@ export function toNorm(p, value) {
   if (p.type === 'select') return (p.options.indexOf(value) + 0.5) / p.options.length
   return p.curve === 'exp'
     ? Math.log(value / p.min) / Math.log(p.max / p.min)
-    : (p.value - p.min) / (p.max - p.min)
+    : (value - p.min) / (p.max - p.min)
 }

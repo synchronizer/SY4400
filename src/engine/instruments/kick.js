@@ -27,7 +27,7 @@ export default {
     const osc = ctx.createOscillator()
     const amp = ctx.createGain()
 
-    osc.type = 'sine'
+    osc.type = wave
     osc.frequency.setValueAtTime(tune * ratio, time)
     osc.frequency.exponentialRampToValueAtTime(45 * ratio, time + 0.12)
 
